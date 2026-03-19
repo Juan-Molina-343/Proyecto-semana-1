@@ -1,5 +1,8 @@
 # 🔹  Proyecto Semana 1
 
+PARA CLONAR git clone https://github.com/Juan-Molina-343/Proyecto-semana-1.git 
+cd bc-react
+
 ## 🎯 Objetivo
 Este proyecto modela un dominio de **Entrenador personal** con clientes, rutinas, ejercicios y registros de sesiones.
 
